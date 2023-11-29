@@ -32,6 +32,14 @@ with [pre-fit models](https://hibag.s3.amazonaws.com/hlares_index.html)
 # Public resource 
 [HLA data from the 1000 Genome Project](https://www.internationalgenome.org/category/hla/): 5 sub-populations with about 500 individuals 
 
+[HLA Ligand Atlas](https://hla-ligand-atlas.org/welcome): A resource of natural HLA ligands presented on benign tissues.
+* comprehensive collection of tissue and HLA allele specific HLA ligands that are naturally presented. 
+
+[HLA-SPREAD](https://hla-spread.igib.res.in):A Natural Language Processing based resource for curating HLA association from PubMed abstracts. HLA Web Resource for SNPs, Populations, Resources, ADRs, Diseases.
+
+[IEAtlas](http://bio-bigdata.hrbmu.edu.cn/IEAtlas/): an atlas of HLA-presented immune epitopes derived from non-coding regions 
+
+
 # HLA reference panel
 
 [Michigan Imputation Server](https://imputationserver.readthedocs.io/en/latest/): HLA reference panel spanning five global populations based on ~20,000 whole-genome sequencing data 
@@ -47,6 +55,7 @@ with [pre-fit models](https://hibag.s3.amazonaws.com/hlares_index.html)
 [HLA-Arena](https://github.com/KavrakiLab/hla-arena): for the structural modeling and analysis of peptide-HLA complexes
 
 [HLAMatchmaker](http://www.epitopes.net/downloads.html): Structural Modeling and Analysis of Peptide-HLA Complexes
+
 
 # HLA-peptide binding 
 
