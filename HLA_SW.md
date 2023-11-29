@@ -1,0 +1,48 @@
+# HLA typing tools
+
+## with WES, WGS
+
+[HLA-LA](https://github.com/DiltheyLab/HLA-LA) 
+
+[HLAscan](https://github.com/SyntekabioTools/HLAscan)
+
+[Kourami](https://github.com/Kingsford-Group/Kourami) 
+
+
+## with array data
+[HIBAG](https://bioconductor.org/packages/release/bioc/html/HIBAG.html)
+with [pre-fit models](https://hibag.s3.amazonaws.com/hlares_index.html)
+* To generate a HIBAG ref. panel, filter SNPS that overlapping with your array data in a corresponding genome build.
+
+[SNP2HLA](http://software.broadinstitute.org/mpg/snp2hla/)
+
+
+## with bulk-RNA seq
+[arcasHLA](https://github.com/RabadanLab/arcasHLA) 
+
+[PHLAT](https://sites.google.com/site/phlatfortype) 
+* It can also use DNA sequences as Input.
+* To obtain access, please contact them at [regn.phlat@gmail.com](mailto:regn.phlat@gmail.com). A valid email with academic domain name is needed
+
+
+> There are other tools: xHLA, HLAminer, HLAforest, OptType, seq2HLA, HLAprofiler, PolySolver,  etc.
+
+
+
+# Public resource 
+[HLA data from the 1000 Genome Project](https://www.internationalgenome.org/category/hla/): 5 sub-populations with about 500 individuals 
+
+# HLA reference panel
+
+[Michigan Imputation Server](https://imputationserver.readthedocs.io/en/latest/): HLA reference panel spanning five global populations based on ~20,000 whole-genome sequencing data 
+* Based on my personal experience,  they are probably good at G-group resolution, but may have low accuracy at 2-field resolution comparing to output from HIBAG.
+
+
+
+# Others
+
+[HATK](https://github.com/WansonChoi/HATK): a collection of tools and modules to perform HLA fine-mapping analysis, which is to identify which HLA allele or amino acid position of the HLA gene is driving the disease. 
+
+[LOHHLA](https://github.com/mskcc/lohhla): Loss Of Heterozygosity in Human Leukocyte Antigen, a computational tool to evaluate HLA loss using next-generation sequencing data.
+
+[HLA3D](http://117.73.12.92:8083/home): an integrated structure-based computational toolkit for immunotherapy
