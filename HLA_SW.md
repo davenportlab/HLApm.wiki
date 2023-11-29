@@ -38,11 +38,32 @@ with [pre-fit models](https://hibag.s3.amazonaws.com/hlares_index.html)
 * Based on my personal experience,  they are probably good at G-group resolution, but may have low accuracy at 2-field resolution comparing to output from HIBAG.
 
 
+# HLA structure
+
+[HLA3DB](https://hla3db.research.chop.edu): comprehensive annotation of peptide/HLA complexes enables blind structure prediction of T cell epitopes
+
+[HLA3D](http://117.73.12.92:8083/home): an integrated structure-based computational toolkit for immunotherapy
+
+[HLA-Arena](https://github.com/KavrakiLab/hla-arena): for the structural modeling and analysis of peptide-HLA complexes
+
+[HLAMatchmaker](http://www.epitopes.net/downloads.html): Structural Modeling and Analysis of Peptide-HLA Complexes
+
+# HLA-peptide binding 
+
+[NetMHCpan](https://services.healthtech.dtu.dk/services/NetMHCpan-4.1/): Quantitative Predictions of  binding of peptides to any MHC molecule of known sequence using artificial neural networks (ANNs)
+
+MATHLA: HLA-peptide binding prediction integrating bidirectional LSTM and multiple head attention mechanism
+
+[IEDB](http://tools.iedb.org/main/): Epitope Prediction
+
 
 # Others
+
 
 [HATK](https://github.com/WansonChoi/HATK): a collection of tools and modules to perform HLA fine-mapping analysis, which is to identify which HLA allele or amino acid position of the HLA gene is driving the disease. 
 
 [LOHHLA](https://github.com/mskcc/lohhla): Loss Of Heterozygosity in Human Leukocyte Antigen, a computational tool to evaluate HLA loss using next-generation sequencing data.
 
-[HLA3D](http://117.73.12.92:8083/home): an integrated structure-based computational toolkit for immunotherapy
+
+[HLA‐EMMA](https://hla-emma.com): tool to analyse HLA class I and class II compatibility on the amino acid level
+
