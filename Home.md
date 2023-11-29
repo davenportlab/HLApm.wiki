@@ -1,4 +1,4 @@
 Welcome to the HLApm wiki!
 
-[HLA software](https://github.com/davenportlab/BSI2023/wiki/HLA_SW) : HLA related software
+[HLA software](https://github.com/davenportlab/HLApm/wiki/HLA_SW) : HLA related software
 
