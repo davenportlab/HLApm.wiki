@@ -8,6 +8,9 @@
 
 [Kourami](https://github.com/Kingsford-Group/Kourami) 
 
+[Michigan Imputation Server](https://imputationserver.readthedocs.io/en/latest/): HLA reference panel spanning five global populations based on ~20,000 whole-genome sequencing data 
+* Based on my personal experience, they are probably good at G-group resolution, but may have low accuracy at 2-field resolution comparing to output from HIBAG.
+
 
 ## with array data
 [HIBAG](https://bioconductor.org/packages/release/bioc/html/HIBAG.html)
@@ -39,11 +42,15 @@ with [pre-fit models](https://hibag.s3.amazonaws.com/hlares_index.html)
 
 [IEAtlas](http://bio-bigdata.hrbmu.edu.cn/IEAtlas/): an atlas of HLA-presented immune epitopes derived from non-coding regions 
 
+[HLAMatchmaker](http://www.epitopes.net/downloads.html):
+* Microsoft Excel format and they consider two groups of epitopes (1) eplets verified experimentally with informative HLA antibodies and (2) the remaining eplets are theoretical considerations, and we do not know which ones will be antibody-verified. The International HLA Epitope Registry https://epregistry.com.br/ has HLA class I and class II eplet lists together with other types of information.
 
-# HLA reference panel
+[Allele Frequencies Net Database (AFND)](http://www.allelefrequencies.net/default.asp)
+* The Allele Frequency Net Database (AFND) provides the scientific community with a freely available repository for the storage of immune gene frequencies in different worldwide populations. Users can contribute the results of their work into one common database and can perform database searches on information already available. We have currently collected data in allele, haplotype and genotype format. However, the success of this website will depend on you to contribute your data.
 
-[Michigan Imputation Server](https://imputationserver.readthedocs.io/en/latest/): HLA reference panel spanning five global populations based on ~20,000 whole-genome sequencing data 
-* Based on my personal experience,  they are probably good at G-group resolution, but may have low accuracy at 2-field resolution comparing to output from HIBAG.
+[allelefrequencies](http://www.allelefrequencies.net/KIR-HLA/default.asp)
+* The The KIR/HLA ligands Database (KIR/HLA-DB) is also a section of the [Allele Frequencies Net Database (AFND)](http://www.allelefrequencies.net/default.asp). The aim of this module is to serve as a repository for the storage of KIR and HLA ligands across worldwide populations.
+
 
 
 # HLA structure
@@ -53,8 +60,6 @@ with [pre-fit models](https://hibag.s3.amazonaws.com/hlares_index.html)
 [HLA3D](http://117.73.12.92:8083/home): an integrated structure-based computational toolkit for immunotherapy
 
 [HLA-Arena](https://github.com/KavrakiLab/hla-arena): for the structural modeling and analysis of peptide-HLA complexes
-
-[HLAMatchmaker](http://www.epitopes.net/downloads.html): Structural Modeling and Analysis of Peptide-HLA Complexes
 
 
 # HLA-peptide binding 
@@ -71,6 +76,15 @@ with [pre-fit models](https://hibag.s3.amazonaws.com/hlares_index.html)
 MATHLA: HLA-peptide binding prediction integrating bidirectional LSTM and multiple head attention mechanism
 
 
+# HLA-TCR
+
+[TCRMatch](https://github.com/IEDB/TCRMatch): Predicting T-Cell Receptor Specificity Based on Sequence Similarity to Previously Characterized Receptors
+
+[CLAIRE](https://github.com/louzounlab/CLAIRE): deep learning based model for predicting TCR-HLA binding
+
+[TCRdock](https://github.com/phbradley/TCRdock): TCR:peptide-MHC modeling and analysis, Structure-based prediction of T cell receptor:peptide-MHC interactions
+
+
 # Others
 
 
@@ -80,4 +94,8 @@ MATHLA: HLA-peptide binding prediction integrating bidirectional LSTM and multip
 
 
 [HLA‐EMMA](https://hla-emma.com): tool to analyse HLA class I and class II compatibility on the amino acid level
+
+[immunotation](https://www.bioconductor.org/packages/release/bioc/html/immunotation.html):Tools for working with diverse immune genes
+[tcrdist3](https://github.com/kmayerb/tcrdist3):Flexible distance measures for comparing T cell receptors
+
 
