@@ -51,6 +51,8 @@ with [pre-fit models](https://hibag.s3.amazonaws.com/hlares_index.html)
 [allelefrequencies](http://www.allelefrequencies.net/KIR-HLA/default.asp)
 * The The KIR/HLA ligands Database (KIR/HLA-DB) is also a section of the [Allele Frequencies Net Database (AFND)](http://www.allelefrequencies.net/default.asp). The aim of this module is to serve as a repository for the storage of KIR and HLA ligands across worldwide populations.
 
+[allelefrequencies](https://github.com/slowkow/allelefrequencies)
+* HLA allele frequencies in tab-delimited format 
 
 
 # HLA structure
